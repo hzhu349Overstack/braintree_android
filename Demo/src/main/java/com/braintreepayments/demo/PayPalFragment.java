@@ -49,7 +49,7 @@ public class PayPalFragment extends BaseFragment {
         TextInputEditText buyerPhoneNationalNumberEditText = view.findViewById(R.id.buyer_phone_national_number_edit_text);
         Button billingAgreementButton = view.findViewById(R.id.paypal_billing_agreement_button);
         Button singlePaymentButton = view.findViewById(R.id.paypal_single_payment_button);
-        Switch offerPayLater = view.findViewById(R.id.offer_pay_later_switch);
+        Button offerPayLaterButton = view.findViewById(R.id.paypal_pay_later_button);
         Switch contactInformationSwitch = view.findViewById(R.id.contact_info_switch);
         Switch amountBreakdownSwitch = view.findViewById(R.id.amount_breakdown_switch);
 
@@ -60,7 +60,7 @@ public class PayPalFragment extends BaseFragment {
                 buyerPhoneCountryCodeEditText.getText().toString(),
                 buyerPhoneNationalNumberEditText.getText().toString(),
                 contactInformationSwitch.isChecked(),
-                offerPayLater.isChecked(),
+                false,
                 amountBreakdownSwitch.isChecked()
             );
         });
@@ -71,8 +71,20 @@ public class PayPalFragment extends BaseFragment {
                 buyerPhoneCountryCodeEditText.getText().toString(),
                 buyerPhoneNationalNumberEditText.getText().toString(),
                 false,
-                offerPayLater.isChecked(),
+                false,
                 amountBreakdownSwitch.isChecked()
+            );
+        });
+
+        offerPayLaterButton.setOnClickListener(v -> {
+            launchPayPal(
+                    false,
+                    buyerEmailEditText.getText().toString(),
+                    buyerPhoneCountryCodeEditText.getText().toString(),
+                    buyerPhoneNationalNumberEditText.getText().toString(),
+                    false,
+                    true,
+                    amountBreakdownSwitch.isChecked()
             );
         });
 

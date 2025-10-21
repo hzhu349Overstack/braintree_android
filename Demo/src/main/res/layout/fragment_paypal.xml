@@ -24,7 +24,7 @@
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-
+        android:layout_marginBottom="20dp"
         android:hint="@string/paypal_phone_country_code">
 
         <com.google.android.material.textfield.TextInputEditText
@@ -56,12 +56,6 @@
         android:text="Add Contact Information" />
 
     <Switch
-        android:id="@+id/offer_pay_later_switch"
-        android:layout_width="match_parent"
-        android:layout_height="@dimen/margin_40"
-        android:text="@string/paypal_offer_pay_later" />
-
-    <Switch
         android:id="@+id/amount_breakdown_switch"
         android:layout_width="match_parent"
         android:layout_height="@dimen/margin_40"
@@ -71,12 +65,29 @@
         android:id="@+id/paypal_single_payment_button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/button_paypal_single_payment"
+        android:textColor="@color/white"
         android:text="@string/paypal_single_payment" />
 
     <Button
         android:id="@+id/paypal_billing_agreement_button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/button_paypal_billing_agreement"
+        android:textColor="@color/slate"
         android:text="@string/paypal_billing_agreement" />
 
+    <Button
+        android:id="@+id/paypal_pay_later_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/button_paypal_pay_later"
+        android:textColor="@color/white"
+        android:text="@string/paypal_pay_later" />
 </LinearLayout>
